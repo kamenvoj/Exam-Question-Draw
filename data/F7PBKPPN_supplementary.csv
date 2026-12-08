@@ -1,0 +1,31 @@
+﻿cislo;nazev;popis;zdroj_hlavni;text_otazky
+D1;Jaký je rozdíl mezi nařízením a směrnicí EU?;;1;Jaký je rozdíl mezi nařízením a směrnicí EU?
+D2;Jaký je rozdíl mezi platností a účinností právního předpisu?;;1;Jaký je rozdíl mezi platností a účinností právního předpisu?
+D3;Proč je zdravotnictví potřeba regulovat?;;1;Proč je zdravotnictví potřeba regulovat?
+D4;Jaký je rozdíl mezi zdravotnickým pracovníkem a poskytovatelem zdravotních služeb?;;2;Jaký je rozdíl mezi zdravotnickým pracovníkem a poskytovatelem zdravotních služeb?
+D5;Co znamená informovaný souhlas a kdy lze poskytnout péči bez souhlasu?;;2;Co znamená informovaný souhlas a kdy lze poskytnout péči bez souhlasu?
+D6;Kdo může nahlížet do zdravotnické dokumentace?;;2;Kdo může nahlížet do zdravotnické dokumentace?
+D7;Kdy je software zdravotnickým prostředkem? Uveďte příklad softwaru, který jím není.;;3;Kdy je software zdravotnickým prostředkem? Uveďte příklad softwaru, který jím není.
+D8;Jak se podle pravidla 11 určuje riziková třída softwaru?;;3;Jak se podle pravidla 11 určuje riziková třída softwaru?
+D9;Proč je určený účel klíčový pro regulaci zdravotnického prostředku?;;3;Proč je určený účel klíčový pro regulaci zdravotnického prostředku?
+D10;Kdo je PRRC a jaké má úkoly?;;4;Kdo je PRRC a jaké má úkoly?
+D11;Jaké doklady o životním cyklu softwaru musí výrobce mít?;;4;Jaké doklady o životním cyklu softwaru musí výrobce mít?
+D12;Kdy se do posuzování shody zapojuje oznámený subjekt?;;4;Kdy se do posuzování shody zapojuje oznámený subjekt?
+D13;Jaký je rozdíl mezi pseudonymizací a anonymizací?;;5;Jaký je rozdíl mezi pseudonymizací a anonymizací?
+D14;Jaký je rozdíl mezi správcem a zpracovatelem osobních údajů?;;5;Jaký je rozdíl mezi správcem a zpracovatelem osobních údajů?
+D15;Proč není souhlas pacienta hlavním právním titulem pro zpracování údajů při poskytování péče?;;5;Proč není souhlas pacienta hlavním právním titulem pro zpracování údajů při poskytování péče?
+D16;Jaký je rozdíl mezi elektronickým podpisem, elektronickou pečetí a časovým razítkem?;;6;Jaký je rozdíl mezi elektronickým podpisem, elektronickou pečetí a časovým razítkem?
+D17;Jaké jsou úrovně interoperability?;;6;Jaké jsou úrovně interoperability?
+D18;Co přináší evropský prostor pro zdravotní data (EHDS)?;;6;Co přináší evropský prostor pro zdravotní data (EHDS)?
+D19;Jaký je rozdíl mezi režimem vyšších a nižších povinností?;;7;Jaký je rozdíl mezi režimem vyšších a nižších povinností?
+D20;Jak se sdílí odpovědnost za kybernetickou bezpečnost zdravotnického prostředku mezi výrobcem a nemocnicí?;;7;Jak se sdílí odpovědnost za kybernetickou bezpečnost zdravotnického prostředku mezi výrobcem a nemocnicí?
+D21;Komu a kdy se hlásí významný kybernetický incident?;;7;Komu a kdy se hlásí významný kybernetický incident?
+D22;Co je u softwaru chráněno autorským právem a co ne?;;8;Co je u softwaru chráněno autorským právem a co ne?
+D23;Na co si dát pozor při použití open source komponent ve vlastním softwaru?;;8;Na co si dát pozor při použití open source komponent ve vlastním softwaru?
+D24;Je kód vytvořený umělou inteligencí autorským dílem?;;8;Je kód vytvořený umělou inteligencí autorským dílem?
+D25;Za jakých podmínek lze v Evropě patentovat řešení obsahující software?;;9;Za jakých podmínek lze v Evropě patentovat řešení obsahující software?
+D26;Jak lze chránit název a vzhled aplikace?;;9;Jak lze chránit název a vzhled aplikace?
+D27;Kdy je výhodnější chránit řešení jako obchodní tajemství než patentem?;;9;Kdy je výhodnější chránit řešení jako obchodní tajemství než patentem?
+D28;Co je předpokládaná hodnota veřejné zakázky a co do ní patří?;;10;Co je předpokládaná hodnota veřejné zakázky a co do ní patří?
+D29;Jaké jsou základní zásady zadávání veřejných zakázek?;;10;Jaké jsou základní zásady zadávání veřejných zakázek?
+D30;Proč nesmí technická specifikace odkazovat na konkrétního výrobce?;;10;Proč nesmí technická specifikace odkazovat na konkrétního výrobce?
