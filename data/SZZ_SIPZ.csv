@@ -1,0 +1,61 @@
+okruh;cislo;text_otazky
+okruh1;1;Finanční řízení zdravotnického zařízení. Hodnocení finanční výkonnosti. Finanční výkazy. Vazby mezi finančními výkazy. Finanční analýza a její metody.
+okruh1;2;Majetková a kapitálová struktura zdravotnického zařízení. Optimalizace kapitálové struktury. Finanční páka, daňový štít.
+okruh1;3;Nákladová a výnosová struktura zdravotnického zařízení a její hodnocení.
+okruh1;4;Plánování a rozpočtování ve zdravotnictví. Členění plánů z hlediska věcného, časového, účelového a úrovně řídicích procesů. Hierarchie cílů v organizaci, MBO. Význam a smysl plánování. Strategické dokumenty MZ ČR.
+okruh1;5;Právní formy poskytovatelů zdravotní péče. Příspěvková organizace a její poslání. Podnikání ve zdravotnictví. Kritéria volby právní formy.
+okruh1;6;Investiční činnost zdravotnického zařízení. Plánování a hodnocení investic. Členění investic. Zdroje financování investic. Odpisy a jejich funkce.
+okruh1;7;Kontrola a její význam při řízení zdravotnického zařízení. Controlling a interní audit. Management rizik.
+okruh1;8;Organizování a jeho význam při řízení zdravotnického zařízení. Typy organizačních struktur. Outsourcing, jeho přínosy i rizika. Change management a jeho postavení v organizování. Implementace změn ve zdravotnictví.
+okruh1;9;Optimalizační přístupy v managementu. Lean management, problematika plýtvání ve zdravotnictví. Vybrané techniky lean managementu.
+okruh1;10;Personální management ve zdravotnictví, metody hodnocení zaměstnanců, styly vedení. Motivace zaměstnanců.
+okruh1;11;Rozhodování a odpovědnost v procesech řízení zdravotnického zařízení. Meritorní, funkční a procedurální stránka rozhodování. Typy rozhodovacích procesů. Skupinové vs. individuální rozhodování. Bariéry rozhodování.
+okruh1;12;Definice pojmu kvalita, její význam. Přístupy k řízení kvality. Zásady a principy v systému řízení kvality.
+okruh1;13;Normativní přístupy k řízení kvality, normy z oblasti systémů managementu kvality ISO 9001, význam ČIA, proces certifikace systémů managementu kvality.
+okruh1;14;Systém řízení kvality u výrobců zdravotnických prostředků, ISO 13485, principy auditu oznámeného subjektu, způsoby posouzení shody v souvislosti s auditem oznámeného subjektu.
+okruh1;15;Hodnocení kvality a bezpečí zdravotních služeb. Interní hodnocení kvality a bezpečí zdravotních služeb, externí hodnocení kvality a bezpečí zdravotních služeb, principy akreditace zdravotnických zařízení, standardy kvality, osoby oprávněné k provádění hodnocení kvality a bezpečí, SAK. 
+okruh1;16;Legislativní regulace poskytování zdravotních služeb. Definice zdravotní služby a specifické zdravotní služby, podmínky poskytování zdravotních služeb, práva pacientů, informovaný souhlas, práva a povinnosti zdravotnických pracovníků.
+okruh1;17;Legislativní regulace zdravotnických prostředků v EU. Definice zdravotnického prostředku, klasifikace zdravotnických prostředků, oznámené subjekty a posouzení shody.
+okruh1;18;Legislativní regulace požadavků pro uvedení zdravotnických prostředků na trh EU. Technická dokumentace, klinické hodnocení, sledování po uvedení na trh, systém vigilance.
+okruh1;19;Legislativní regulace zdravotnických prostředků na národní úrovni. Zákon o zdravotnických prostředcích a diagnostických zdravotnických prostředcích in vitro, činnosti regulatorních orgánů, povinnosti dodavatelů ZP, informační systémy zdravotnických prostředků.
+okruh1;20;Legislativní regulace prostředků s měřící funkcí. Zákon o metrologii, druhy měřidel, zajišťování jednotnosti a správnosti měřidel, metrologická návaznost, nemocniční meteorologický řád.
+okruh2;1;Zdraví, determinanty zdraví. Ochrana osobních a zvláštních osobních údajů ve zdravotnictví.
+okruh2;2;"Preventivní programy v ČR. Základy zdravotnické etiky; Helsinská konvence."
+okruh2;3;Specifika provozu zdravotnických zařízení – dětská oddělení, geriatrie.
+okruh2;4;Systém sociálního pojištění a zabezpečení v ČR (důchodové pojištění, nemocenské pojištění, státní sociální pomoc).
+okruh2;5;Epidemiologie infekčních a neinfekčních nemocí (terminologie, epidemie, pandemie, sledování, opatření, mezinárodní propojení).
+okruh2;6;Zdravotnické registry v ČR (právní ukotvení, typy registrů, zásady, přehled, význam, využití).
+okruh2;7;Vymezení pojmů mimořádná událost a krizová situace. Klasifikace hrozeb s potenciálním dopadem na území České republiky a jejich možný vliv na vznik krizové situace. Charakteristika krizových stavů podle právního řádu ČR a podmínky jejich vyhlašování.
+okruh2;8;Státní správa ve zdravotnictví, hlavní správní úřady, jejich role a kompetence, dopady na provoz zdravotnických zařízení.
+okruh2;9;Řízení zdravotnictví v ČR (právní ukotvení, systém, metody, vztahy zdravotnických zařízení).
+okruh2;10;Právní odpovědnost ve zdravotnictví (zdravotnické zařízení, zdravotnický pracovník, pacient, zdravotnická dokumentace).
+okruh2;11;Podstata, struktura a význam integrovaného záchranného systému v České republice. Přehled klíčových právních předpisů upravujících jeho činnost. Charakteristika základních a ostatních složek IZS a jejich hlavní úkoly.
+okruh2;12;Typy klinických studií a jejich hodnocení. Provoz chirurgických zařízení.
+okruh2;13;Orgány ochrany veřejného zdraví (právní ukotvení, systém, pravomoci, typy opatření).
+okruh2;14;Role a úkoly zdravotních pojišťoven (právní ukotvení, pravomoci, úkoly).
+okruh2;15;Koordinace složek integrovaného záchranného systému při společném zásahu – úrovně řízení, principy spolupráce a role jednotlivých aktérů. Druhy a význam dokumentace IZS v rámci přípravy a realizace zásahů.
+okruh2;16;Práva a povinnosti pacientů (právní ukotvení, předem vyslovené přání, informovaný souhlas, nahlížení do zdravotnické dokumentace).
+okruh2;17;Zásady krizového managementu ve zdravotnictví. Koordinace činností mezi orgány krizového řízení a poskytovateli zdravotních služeb. Klíčové úkoly při zajišťování krizové připravenosti zdravotnického systému. Přehled právních předpisů a specifika traumatologického a krizového plánování.
+okruh2;18;Funkce, struktura a řízení zdravotnické záchranné služby. Klíčové úkoly ZZS a její kooperace s ostatními složkami IZS. Specifika zdravotnického záchranného řetězce a plánování zdravotnické odezvy při mimořádných událostech a krizových situacích.
+okruh2;19;Traumatologický plán. Provoz traumatologického oddělení.
+okruh2;20;Bezpečnost zdravotnických zařízení, specifika typů monoblok a pavilonová nemocnice. Připravenost na živelní pohromy. Kybernetická bezpečnost.
+okruh3;1;Přehled přístrojů a vybavení jednotek ARO a JIP. Technická infrastruktura jednotek ARO a JIP. Záložní zdroje elektrické energie, medicinální plyny.
+okruh3;2;Monitory životních funkcí – přehled měřených veličin, principů měření a výpočtu typických údajů. Fyziologické hodnoty měřených signálů a veličin.
+okruh3;3;Defibrilátory, kardiostimulátory, elektrochirurgické jednotky. Základní principy a technické parametry jednotlivých metod.
+okruh3;4;Umělá plicní ventilace. Přehled základních režimů umělé plicní ventilace, přehled základních pojmů: tlaky PEEP a PIP, frakce kyslíku, dechový objem, minutová ventilace, fyziologické hodnoty krevních plynů.
+okruh3;5;RTG, CT. UZV, hybridní zobrazovací systémy. Základní vlastnosti a technické parametry zobrazovacích modalit. Typické použití jednotlivých modalit a jejich omezení.
+okruh3;6;Plánování, hodnocení potřeb, výběr, nákup zdravotnického vybavení. Zadávání veřejných zakázek. Studie proveditelnosti. Přístrojová komise.
+okruh3;7;Účel použití a pořízení zdravotnické techniky. Předání nového zdravotnického prostředku. Školení bezpečného používání, opravy a údržby zdravotnických prostředků.
+okruh3;8;Návrh rozmístění místností v nemocnicích – pavilon vs. monoblok. Rozvržení oddělení. Význam čistých prostor. Stavební dispozice pro zajištění odpovídajícího hygienického standardu.
+okruh3;9;Vyhodnocení technických specifikací zdravotnických prostředků. Posouzení předpokládané ceny zdravotnické techniky ve výběrovém řízení. Faktory ovlivňující rozhodování.
+okruh3;10;Management oddělení zobrazovacích metod – Specifika prostor dle požadavků (UZ, RTG, CT, PET, SPECT, MR, endoskopie). Ochrana pacientů a personálu před ionizujícím zářením.
+okruh3;11;Hodnocení zdravotnických technologií. Proces HTA a rozhodování, HTA, Core model, HTA v ČR.
+okruh3;12;Získávání důkazů pro studie HTA. Systematické rešerše a meta-analýzy v rámci HTA. Typy primárních klinických studií (RCT, observační). Hodnocení kvality a relevance důkazů.
+okruh3;13;Kvantifikace přínosů zdravotnických technologií. Přirozené veličiny, kvalita života související se zdravím, QALY a další podobné míry, hodnocení podle více kritérií.
+okruh3;14;Náklady v rámci klinicko-ekonomického hodnocení, klasifikace nákladů, metody stanovení přímých nákladů, náklady spojené se ztrátou produktivity.
+okruh3;15;Klinicko-ekonomické hodnocení. Výběr metody klinicko-ekonomického hodnocení, nastavení analýzy, interpretace výsledků, hranice ochoty platit, analýza citlivosti, základy modelování.
+okruh3;16;eHealth - definice, přínosy, použití ve zdravotnictví. Perspektivy dalšího rozvoje.
+okruh3;17;eHealth - aktuální přehled stavu elektronizace zdravotnictví v ČR. Národní systémy - eRecept, ePACS, eNeschopenka.
+okruh3;18;Základní registry státní správy. Národní zdravotnický informační systém
+okruh3;19;Nemocniční informační systém a jeho složky (KIS, RIS, LIS, PACS).
+okruh3;20;Informační systémy ve zdravotnictví - bezpečnost, implementace.
