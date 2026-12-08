@@ -1,19 +1,25 @@
 ﻿cislo;nazev;popis;zdroj_hlavni;text_otazky
-D1;Jak MDR definuje zdravotnický prostředek?;;1;Jak MDR definuje zdravotnický prostředek?
-D2;Jaký je rozdíl mezi výrobcem, dovozcem a distributorem zdravotnického prostředku?;;1;Jaký je rozdíl mezi výrobcem, dovozcem a distributorem zdravotnického prostředku?
-D3;Jakým způsobem se určují rizikové třídy zdravotnických prostředků?;;1;Jakým způsobem se určují rizikové třídy zdravotnických prostředků?
-D4;Jaký je rozdíl mezi certifikací a akreditací?;;2;Jaký je rozdíl mezi certifikací a akreditací?
-D5;Jakou úlohu má Český institut pro akreditaci (ČIA)?;;2;Jakou úlohu má Český institut pro akreditaci (ČIA)?
-D6;Co znamená harmonizovaná technická norma v souvislosti s MDR?;;2;Co znamená harmonizovaná technická norma v souvislosti s MDR?
-D7;Co upravuje příloha II MDR?;;3;Co upravuje příloha II MDR?
-D8;Jaké dokumenty jsou popsány v příloze III MDR?;;3;Jaké dokumenty jsou popsány v příloze III MDR?
-D9;Jaký je účel technické dokumentace zdravotnického prostředku?;;3;Jaký je účel technické dokumentace zdravotnického prostředku?
-D10;Jaký je účel hodnocení biokompatibility zdravotnického prostředku?;;4;Jaký je účel hodnocení biokompatibility zdravotnického prostředku?
-D11;Uveďte příklady předklinických zkoušek zdravotnických prostředků.;;4;Uveďte příklady předklinických zkoušek zdravotnických prostředků.
-D12;Jakou roli mají technické normy při plánování předklinického testování?;;4;Jakou roli mají technické normy při plánování předklinického testování?
-D13;Co je oznámený subjekt a jaká je jeho úloha?;;5;Co je oznámený subjekt a jaká je jeho úloha?
-D14;K čemu slouží databáze NANDO?;;5;K čemu slouží databáze NANDO?
-D15;Podle čeho výrobce vybírá postup posuzování shody?;;5;Podle čeho výrobce vybírá postup posuzování shody?
-D16;Jaký je rozdíl mezi PMS a PMCF?;;6;Jaký je rozdíl mezi PMS a PMCF?
-D17;Čím se liší PMSR a PSUR?;;6;Čím se liší PMSR a PSUR?
-D18;Co znamená vigilance u zdravotnických prostředků?;;6;Co znamená vigilance u zdravotnických prostředků?
+D1;Jaký je rozdíl mezi směrnicí a nařízením o zdravotnických prostředcích?;;1;Jaký je rozdíl mezi směrnicí a nařízením o zdravotnických prostředcích?
+D2;Podle čeho se rozhoduje, zda je výrobek zdravotnickým prostředkem?;;1;Podle čeho se rozhoduje, zda je výrobek zdravotnickým prostředkem?
+D3;Jaké jsou rizikové třídy zdravotnických prostředků? Uveďte příklad pro každou třídu.;;1;Jaké jsou rizikové třídy zdravotnických prostředků? Uveďte příklad pro každou třídu.
+D4;Jaký je rozdíl mezi přílohou II a přílohou III MDR?;;2;Jaký je rozdíl mezi přílohou II a přílohou III MDR?
+D5;K čemu slouží matice GSPR?;;2;K čemu slouží matice GSPR?
+D6;Jaké je pořadí opatření ke kontrole rizika?;;2;Jaké je pořadí opatření ke kontrole rizika?
+D7;Jaký je rozdíl mezi verifikací a validací? Uveďte příklad.;;3;Jaký je rozdíl mezi verifikací a validací? Uveďte příklad.
+D8;Proč se kritéria přijetí stanovují před zahájením zkoušky?;;3;Proč se kritéria přijetí stanovují před zahájením zkoušky?
+D9;Co znamená předpoklad shody při použití harmonizované normy?;;3;Co znamená předpoklad shody při použití harmonizované normy?
+D10;Kdy nejsou nutné nové zkoušky biokompatibility?;;4;Kdy nejsou nutné nové zkoušky biokompatibility?
+D11;Jaký je rozdíl mezi zkušební laboratoří, akreditovanou laboratoří a oznámeným subjektem?;;4;Jaký je rozdíl mezi zkušební laboratoří, akreditovanou laboratoří a oznámeným subjektem?
+D12;Co se ověřuje při zkouškách EMC?;;4;Co se ověřuje při zkouškách EMC?
+D13;Jaký je rozdíl mezi klinickým hodnocením a klinickou zkouškou?;;5;Jaký je rozdíl mezi klinickým hodnocením a klinickou zkouškou?
+D14;Jaké jsou tři pilíře ekvivalence?;;5;Jaké jsou tři pilíře ekvivalence?
+D15;Kdy lze využít výjimku podle čl. 61 odst. 10?;;5;Kdy lze využít výjimku podle čl. 61 odst. 10?
+D16;Kdy smí klinická zkouška začít?;;6;Kdy smí klinická zkouška začít?
+D17;Jaké jsou povinnosti zadavatele klinické zkoušky?;;6;Jaké jsou povinnosti zadavatele klinické zkoušky?
+D18;Co upravuje norma EN ISO 14155?;;6;Co upravuje norma EN ISO 14155?
+D19;Kdy je zapojení oznámeného subjektu povinné?;;7;Kdy je zapojení oznámeného subjektu povinné?
+D20;Jaké informace najdeme v databázi NANDO?;;7;Jaké informace najdeme v databázi NANDO?
+D21;Jaký je rozdíl mezi postupy podle přílohy IX a přílohy X?;;7;Jaký je rozdíl mezi postupy podle přílohy IX a přílohy X?
+D22;Jaký je vztah mezi ISO 13485 a MDR?;;8;Jaký je vztah mezi ISO 13485 a MDR?
+D23;Jaký je rozdíl mezi certifikátem oznámeného subjektu, EU prohlášením o shodě a označením CE?;;8;Jaký je rozdíl mezi certifikátem oznámeného subjektu, EU prohlášením o shodě a označením CE?
+D24;Co následuje, když auditor zjistí neshodu?;;8;Co následuje, když auditor zjistí neshodu?
