@@ -1,25 +1,34 @@
 ﻿cislo;nazev;popis;zdroj_hlavni;text_otazky
-D1;Jaká základní práva má pacient při poskytování zdravotních služeb?;;1;Jaká základní práva má pacient při poskytování zdravotních služeb?
-D2;Co patří do zdravotnické dokumentace a k čemu slouží?;;1;Co patří do zdravotnické dokumentace a k čemu slouží?
-D3;Jaké základní povinnosti má poskytovatel zdravotních služeb?;;1;Jaké základní povinnosti má poskytovatel zdravotních služeb?
-D4;Jak se získává odborná způsobilost k výkonu povolání biomedicínského technika?;;2;Jak se získává odborná způsobilost k výkonu povolání biomedicínského technika?
-D5;Jaký je účel celoživotního vzdělávání biomedicínského technika?;;2;Jaký je účel celoživotního vzdělávání biomedicínského technika?
-D6;Jaký je rozdíl mezi odbornou a specializovanou způsobilostí?;;2;Jaký je rozdíl mezi odbornou a specializovanou způsobilostí?
-D7;Co znamená posouzení shody výrobku s příslušnými požadavky?;;3;Co znamená posouzení shody výrobku s příslušnými požadavky?
-D8;Jaký je rozdíl mezi technickou a harmonizovanou technickou normou?;;3;Jaký je rozdíl mezi technickou a harmonizovanou technickou normou?
-D9;Které hospodářské subjekty se podílejí na dodávání výrobků na trh EU?;;3;Které hospodářské subjekty se podílejí na dodávání výrobků na trh EU?
-D10;Jak MDR definuje zdravotnický prostředek?;;4;Jak MDR definuje zdravotnický prostředek?
-D11;Jak se stanovuje riziková třída zdravotnického prostředku?;;4;Jak se stanovuje riziková třída zdravotnického prostředku?
-D12;Jaké povinnosti má distributor zdravotnického prostředku?;;4;Jaké povinnosti má distributor zdravotnického prostředku?
-D13;Co upravuje příloha II MDR?;;5;Co upravuje příloha II MDR?
-D14;Na jaké dokumenty se zaměřuje příloha III MDR?;;5;Na jaké dokumenty se zaměřuje příloha III MDR?
-D15;Proč musí výrobce udržovat technickou dokumentaci aktuální?;;5;Proč musí výrobce udržovat technickou dokumentaci aktuální?
-D16;Jakou úlohu plní oznámený subjekt při posuzování shody?;;6;Jakou úlohu plní oznámený subjekt při posuzování shody?
-D17;K čemu slouží databáze NANDO?;;6;K čemu slouží databáze NANDO?
-D18;Co ovlivňuje volbu postupu posuzování shody podle MDR?;;6;Co ovlivňuje volbu postupu posuzování shody podle MDR?
-D19;Jaký je rozdíl mezi PMS a PMCF?;;7;Jaký je rozdíl mezi PMS a PMCF?
-D20;Čím se liší PMSR od PSUR?;;7;Čím se liší PMSR od PSUR?
-D21;Co zahrnuje systém vigilance zdravotnických prostředků?;;7;Co zahrnuje systém vigilance zdravotnických prostředků?
-D22;Jaký je rozdíl mezi kalibrací a ověřováním měřidla?;;8;Jaký je rozdíl mezi kalibrací a ověřováním měřidla?
-D23;Co vyjadřuje metrologická návaznost měření?;;8;Co vyjadřuje metrologická návaznost měření?
-D24;Co znamená metrologická konfirmace?;;8;Co znamená metrologická konfirmace?
+D1;Jaký je rozdíl mezi nařízením a směrnicí EU?;;1;Jaký je rozdíl mezi nařízením a směrnicí EU?
+D2;Jaký je rozdíl mezi platností a účinností právního předpisu?;;1;Jaký je rozdíl mezi platností a účinností právního předpisu?
+D3;Proč je zdravotnictví potřeba regulovat?;;1;Proč je zdravotnictví potřeba regulovat?
+D4;Jaký je rozdíl mezi zdravotnickým pracovníkem a poskytovatelem zdravotních služeb?;;2;Jaký je rozdíl mezi zdravotnickým pracovníkem a poskytovatelem zdravotních služeb?
+D5;Co znamená informovaný souhlas a kdy lze poskytnout péči bez souhlasu?;;2;Co znamená informovaný souhlas a kdy lze poskytnout péči bez souhlasu?
+D6;Kdo může nahlížet do zdravotnické dokumentace?;;2;Kdo může nahlížet do zdravotnické dokumentace?
+D7;Jakými cestami lze získat odbornou způsobilost biomedicínského technika?;;3;Jakými cestami lze získat odbornou způsobilost biomedicínského technika?
+D8;Jaké předpoklady kromě odborné způsobilosti musí splnit zdravotnický pracovník k výkonu povolání?;;3;Jaké předpoklady kromě odborné způsobilosti musí splnit zdravotnický pracovník k výkonu povolání?
+D9;Jakou roli má biomedicínský technik v životním cyklu zdravotnického prostředku?;;3;Jakou roli má biomedicínský technik v životním cyklu zdravotnického prostředku?
+D10;Jaký je rozdíl mezi dodáním na trh a uvedením na trh?;;4;Jaký je rozdíl mezi dodáním na trh a uvedením na trh?
+D11;Co znamená presumpce shody u harmonizované normy?;;4;Co znamená presumpce shody u harmonizované normy?
+D12;Co vyjadřuje označení CE?;;4;Co vyjadřuje označení CE?
+D13;Podle čeho se rozhoduje, zda je výrobek zdravotnickým prostředkem?;;5;Podle čeho se rozhoduje, zda je výrobek zdravotnickým prostředkem?
+D14;Jaké jsou rizikové třídy zdravotnických prostředků? Uveďte příklad pro každou třídu.;;5;Jaké jsou rizikové třídy zdravotnických prostředků? Uveďte příklad pro každou třídu.
+D15;Jaké hospodářské subjekty MDR rozlišuje a jaké mají role?;;5;Jaké hospodářské subjekty MDR rozlišuje a jaké mají role?
+D16;Kdy se do posuzování shody zapojuje oznámený subjekt?;;6;Kdy se do posuzování shody zapojuje oznámený subjekt?
+D17;K čemu slouží systém UDI?;;6;K čemu slouží systém UDI?
+D18;Co obsahuje EU prohlášení o shodě?;;6;Co obsahuje EU prohlášení o shodě?
+D19;Jaký je rozdíl mezi ověřováním a validací?;;7;Jaký je rozdíl mezi ověřováním a validací?
+D20;Jaké je pořadí opatření ke kontrole rizika?;;7;Jaké je pořadí opatření ke kontrole rizika?
+D21;K čemu slouží matice GSPR?;;7;K čemu slouží matice GSPR?
+D22;Co je stav techniky a proč je důležitý pro klinické hodnocení?;;8;Co je stav techniky a proč je důležitý pro klinické hodnocení?
+D23;Jaké oblasti se porovnávají při prokazování rovnocennosti prostředků?;;8;Jaké oblasti se porovnávají při prokazování rovnocennosti prostředků?
+D24;Kdy je nutné klinické hodnocení aktualizovat?;;8;Kdy je nutné klinické hodnocení aktualizovat?
+D25;Jaký je rozdíl mezi PMSR a PSUR?;;9;Jaký je rozdíl mezi PMSR a PSUR?
+D26;Co je závažná nežádoucí příhoda?;;9;Co je závažná nežádoucí příhoda?
+D27;Jaký je cíl PMCF?;;9;Jaký je cíl PMCF?
+D28;Co je bezpečnostně technická kontrola a jak často se provádí?;;10;Co je bezpečnostně technická kontrola a jak často se provádí?
+D29;Kdo může provádět instruktáž obsluhy zdravotnického prostředku?;;10;Kdo může provádět instruktáž obsluhy zdravotnického prostředku?
+D30;Co musí poskytovatel ověřit při převzetí nového prostředku?;;10;Co musí poskytovatel ověřit při převzetí nového prostředku?
+D31;Jaký je rozdíl mezi ověřením a kalibrací měřidla?;;11;Jaký je rozdíl mezi ověřením a kalibrací měřidla?
+D32;Co je metrologická návaznost?;;11;Co je metrologická návaznost?
+D33;Co je stanovené měřidlo? Uveďte příklad ze zdravotnictví.;;11;Co je stanovené měřidlo? Uveďte příklad ze zdravotnictví.
