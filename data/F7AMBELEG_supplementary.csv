@@ -1,25 +1,49 @@
 ﻿cislo;nazev;popis;zdroj_hlavni;text_otazky
 D1;What is the difference between an EU regulation and an EU directive?;;1;What is the difference between an EU regulation and an EU directive?
-D2;What does the hierarchy of legal norms describe?;;1;What does the hierarchy of legal norms describe?
-D3;Why is healthcare subject to specific regulatory requirements?;;1;Why is healthcare subject to specific regulatory requirements?
-D4;What is informed consent and when is it required?;;2;What is informed consent and when is it required?
-D5;What is the purpose of patient confidentiality?;;2;What is the purpose of patient confidentiality?
-D6;What is the significance of a patient’s previously expressed wishes?;;2;What is the significance of a patient’s previously expressed wishes?
-D7;What is a harmonised European standard?;;3;What is a harmonised European standard?
-D8;What is the difference between a manufacturer and an importer in an EU product supply chain?;;3;What is the difference between a manufacturer and an importer in an EU product supply chain?
-D9;What is the purpose of conformity assessment before placing a product on the EU market?;;3;What is the purpose of conformity assessment before placing a product on the EU market?
-D10;What is the intended purpose of a medical device?;;4;What is the intended purpose of a medical device?
-D11;What factors determine a medical device’s risk class under the MDR?;;4;What factors determine a medical device’s risk class under the MDR?
-D12;What are the basic obligations of an authorised representative under the MDR?;;4;What are the basic obligations of an authorised representative under the MDR?
-D13;What information must be included in a medical device’s technical documentation?;;5;What information must be included in a medical device’s technical documentation?
-D14;What is the purpose of the general safety and performance requirements checklist?;;5;What is the purpose of the general safety and performance requirements checklist?
-D15;How does Annex III of the MDR relate to post-market surveillance documentation?;;5;How does Annex III of the MDR relate to post-market surveillance documentation?
-D16;What is the role of a notified body in medical device conformity assessment?;;6;What is the role of a notified body in medical device conformity assessment?
-D17;What information can be found in the NANDO database?;;6;What information can be found in the NANDO database?
-D18;Why does the selected conformity assessment route depend on the device classification?;;6;Why does the selected conformity assessment route depend on the device classification?
-D19;What is the difference between a PMS report and a PSUR?;;7;What is the difference between a PMS report and a PSUR?
-D20;What is the purpose of the vigilance system for medical devices?;;7;What is the purpose of the vigilance system for medical devices?
-D21;What types of information can be used for post-market surveillance?;;7;What types of information can be used for post-market surveillance?
-D22;What is the difference between copyright and a patent?;;8;What is the difference between copyright and a patent?
-D23;What kinds of inventions can be protected by a patent?;;8;What kinds of inventions can be protected by a patent?
-D24;What are the main stages of a patent application process?;;8;What are the main stages of a patent application process?
+D2;What is the difference between the validity and the effectiveness of a legal act?;;1;What is the difference between the validity and the effectiveness of a legal act?
+D3;Why does healthcare need to be regulated?;;1;Why does healthcare need to be regulated?
+D4;What is the difference between a healthcare professional and a healthcare provider?;;2;What is the difference between a healthcare professional and a healthcare provider?
+D5;What is informed consent and when can care be provided without consent?;;2;What is informed consent and when can care be provided without consent?
+D6;Who may access a patient’s medical records?;;2;Who may access a patient’s medical records?
+D7;What is the difference between making available on the market and placing on the market?;;3;What is the difference between making available on the market and placing on the market?
+D8;What does presumption of conformity mean for a harmonised standard?;;3;What does presumption of conformity mean for a harmonised standard?
+D9;What does the CE marking express?;;3;What does the CE marking express?
+D10;How do we decide whether a product is a medical device?;;4;How do we decide whether a product is a medical device?
+D11;What are the risk classes of medical devices? Give an example for each class.;;4;What are the risk classes of medical devices? Give an example for each class.
+D12;Which economic operators does the MDR define and what are their roles?;;4;Which economic operators does the MDR define and what are their roles?
+D13;What are the conditions for placing a medical device on the market?;;5;What are the conditions for placing a medical device on the market?
+D14;What is the purpose of the UDI system?;;5;What is the purpose of the UDI system?
+D15;What information does the EU declaration of conformity contain?;;5;What information does the EU declaration of conformity contain?
+D16;What is the difference between Annex II and Annex III of the MDR?;;6;What is the difference between Annex II and Annex III of the MDR?
+D17;What is the purpose of the GSPR checklist?;;6;What is the purpose of the GSPR checklist?
+D18;What is the difference between verification and validation?;;6;What is the difference between verification and validation?
+D19;What is the difference between a PMSR and a PSUR?;;7;What is the difference between a PMSR and a PSUR?
+D20;What is a serious incident?;;7;What is a serious incident?
+D21;What is the aim of PMCF?;;7;What is the aim of PMCF?
+D22;When is the involvement of a notified body mandatory?;;8;When is the involvement of a notified body mandatory?
+D23;What information can be found in the NANDO database?;;8;What information can be found in the NANDO database?
+D24;What is the difference between the procedures in Annex IX and Annex X?;;8;What is the difference between the procedures in Annex IX and Annex X?
+D25;What is the relationship between ISO 13485 and the MDR?;;9;What is the relationship between ISO 13485 and the MDR?
+D26;What is the difference between an NB certificate, the EU declaration of conformity and the CE marking?;;9;What is the difference between an NB certificate, the EU declaration of conformity and the CE marking?
+D27;What happens when an auditor finds a nonconformity?;;9;What happens when an auditor finds a nonconformity?
+D28;What are the IVD risk classes? Give an example for each class.;;10;What are the IVD risk classes? Give an example for each class.
+D29;What are the three pillars of performance evaluation of an IVD?;;10;What are the three pillars of performance evaluation of an IVD?
+D30;Under what conditions may a health institution use an in-house test?;;10;Under what conditions may a health institution use an in-house test?
+D31;What obligations does a healthcare provider have when a serious incident occurs with a medical device?;;11;What obligations does a healthcare provider have when a serious incident occurs with a medical device?
+D32;What is a safety-technical inspection and how often is it performed in the Czech Republic?;;11;What is a safety-technical inspection and how often is it performed in the Czech Republic?
+D33;Which additional rules apply to medical devices emitting ionising radiation?;;11;Which additional rules apply to medical devices emitting ionising radiation?
+D34;What is the difference between verification and calibration of a measuring instrument?;;12;What is the difference between verification and calibration of a measuring instrument?
+D35;What is metrological traceability?;;12;What is metrological traceability?
+D36;Why are the requirements for placing a measuring instrument on the market different from those for its use?;;12;Why are the requirements for placing a measuring instrument on the market different from those for its use?
+D37;How do we distinguish a medicinal product from a medical device?;;13;How do we distinguish a medicinal product from a medical device?
+D38;When is the centralised authorisation procedure mandatory?;;13;When is the centralised authorisation procedure mandatory?
+D39;Why does a generic medicinal product not need its own clinical trials?;;13;Why does a generic medicinal product not need its own clinical trials?
+D40;What are the requirements for granting a patent?;;14;What are the requirements for granting a patent?
+D41;What cannot be patented in healthcare?;;14;What cannot be patented in healthcare?
+D42;What is the difference between a patent and a utility model?;;14;What is the difference between a patent and a utility model?
+D43;What is the estimated value of a public contract and what does it include?;;15;What is the estimated value of a public contract and what does it include?
+D44;What are the basic principles of public procurement?;;15;What are the basic principles of public procurement?
+D45;Why must a technical specification not refer to a specific manufacturer?;;15;Why must a technical specification not refer to a specific manufacturer?
+D46;Why are health data a special category of personal data?;;16;Why are health data a special category of personal data?
+D47;What is the difference between a data controller and a data processor?;;16;What is the difference between a data controller and a data processor?
+D48;What obligations does NIS2 impose on healthcare organisations?;;16;What obligations does NIS2 impose on healthcare organisations?
