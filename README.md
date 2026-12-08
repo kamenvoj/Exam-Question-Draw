@@ -48,7 +48,11 @@ Doporučená citace:
 
 > Exam Question Draw. V. Kamenský, O. Gajdoš, M. Holá. FBMI ČVUT v Praze, 2026.
 
-Aplikace byla vytvářena s pomocí nástrojů umělé inteligence ChatGPT (OpenAI) a Claude (Anthropic), včetně zvukových efektů.
+## Využití umělé inteligence
+
+Aplikace byla vyvíjena s podporou nástrojů generativní umělé inteligence ChatGPT (OpenAI) a Claude (Anthropic). Tyto nástroje byly využity při implementaci programového kódu, animací a zvukových efektů.
+
+Koncepce aplikace, pravidla losování, výběr a znění zkušebních otázek i podoba jednotlivých funkcí vznikly pod vedením autorů, kteří výstupy vytvořené s podporou AI průběžně revidovali a testovali.
 
 ## Licence
 
